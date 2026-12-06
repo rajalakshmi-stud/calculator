@@ -30,6 +30,8 @@ script.js – JavaScript Program
 
 
 ## OUTPUT
+<img width="555" height="727" alt="image" src="https://github.com/user-attachments/assets/0897befd-a24b-4108-9cf2-92357746d471" />
+
 
 
 ## RESULT
